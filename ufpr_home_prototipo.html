@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>UFPR - Portal do Estudante</title>
+    <style>
+      :root { --bg:#f6f7fb; --ink:#1e3c5a; --muted:#5f6b7a; --card:#fff; --line:#e2e8f0; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, 'Helvetica Neue', Arial; }
+      header { background:#1e3c5a; color:#fff; padding:16px 20px; display:flex; gap:16px; align-items:center; justify-content:space-between; }
+      header h1 { margin:0; font-size:20px; }
+      .search { flex:1; max-width:600px; display:flex; gap:8px; }
+      .search input { flex:1; padding:10px 12px; border-radius:10px; border:1px solid var(--line); }
+      .lang { background:#fff; color:#333; border-radius:10px; padding:10px 12px; }
+      .wrap { max-width:1200px; margin:0 auto; padding:20px; }
+      .widgets { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:12px; }
+      .widget { background:var(--card); padding:14px; border:1px solid var(--line); border-radius:12px; color:var(--muted);}
+
+      .grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; margin-top:16px; }
+      .card {
+        background: var(--card-bg, var(--card));
+        border:1px solid var(--line);
+        border-radius:14px;
+        padding:14px;
+        display:flex; flex-direction:column; gap:8px;
+      }
+      .card h3 { margin:0; font-size:16px; color:var(--ink);}
+      .card p { margin:0; color:var(--muted); font-size:14px; }
+      .card a { margin-top:auto; align-self:flex-end; background:#1e3c5a; color:#fff; text-decoration:none; padding:8px 12px; border-radius:10px; }
+
+      /* 🔹 Cores por serviço */
+      .card.siga{ --card-bg:#7FFF00; }                 /* IRA / SIGA (verde como exemplo) */
+      .card.portal{ --card-bg:#FFE082; }               /* amber 200 */
+      .card.ufpr-virtual{ --card-bg:#BBDEFB; }         /* light blue 200 */
+      .card.office{ --card-bg:#B2DFDB; }               /* teal 200 */
+      .card.ru{ --card-bg:#FFCDD2; }                   /* red 200 */
+      .card.intercampi{ --card-bg:#FFF9C4; }           /* yellow 200 */
+      .card.prae{ --card-bg:#F8BBD0; }                 /* pink 200 */
+      .card.sibi{ --card-bg:#D1C4E9; }                 /* deep purple 200 */
+      .card.internacional{ --card-bg:#B3E5FC; }        /* cyan 200 */
+      .card.estagios{ --card-bg:#DCEDC8; }             /* light lime 200 */
+      .card.casa3{ --card-bg:#FFE0B2; }                /* orange 200 */
+      .card.casa4{ --card-bg:#CFD8DC; }                /* blue grey 200 */
+      .card.secretaria{ --card-bg:#E1BEE7; }           /* purple 200 */
+
+      footer { text-align:center; color:#64748b; font-size:12px; padding:24px; }
+
+      @media (max-width: 960px) {
+        .grid { grid-template-columns:1fr 1fr; }
+        .widgets { grid-template-columns:1fr; }
+      }
+      @media (max-width: 600px) {
+        .grid { grid-template-columns:1fr; }
+        header h1 { font-size:16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>UFPR - Portal do Estudante</h1>
+      <div class="search">
+        <input placeholder="Buscar sistemas, ex.: 'IRA'…"/>
+        <div class="lang">PT ▾</div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="widgets">
+        <div class="widget">Próximo Intercampi: <strong>14:20</strong> • RU hoje até <strong>14:00</strong></div>
+        <div class="widget">Meu IRA: <strong>0,00–1,00</strong> (link para SIGA) • Favoritos: UFPR Virtual, Office 365…</div>
+      </section>
+
+      <section class="grid">
+        <div class="card siga">
+          <h3>SIGA (IRA, matrícula, histórico)</h3>
+          <p>Sistema acadêmico para notas, matrícula e acesso ao IRA.</p>
+          <a href="https://siga.ufpr.br/portal/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card portal">
+          <h3>Portal de Sistemas (catálogo)</h3>
+          <p>Entrada única para sistemas institucionais da UFPR.</p>
+          <a href="https://sistemas.ufpr.br/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card ufpr-virtual">
+          <h3>UFPR Virtual (AVA - Moodle)</h3>
+          <p>Ambiente virtual para aulas EAD/híbridas e apoio ao presencial.</p>
+          <a href="https://ufprvirtual.ufpr.br/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card office">
+          <h3>Office 365 (e-mail, Teams, OneDrive)</h3>
+          <p>Pacote institucional de produtividade com login @ufpr.br.</p>
+          <a href="https://www.office.com/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card ru">
+          <h3>Restaurante Universitário (RU)</h3>
+          <p>Informações de funcionamento, benefício e cardápio.</p>
+          <a href="https://pra.ufpr.br/ru/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card intercampi">
+          <h3>Intercampi (Ônibus)</h3>
+          <p>Horários e rotas das linhas intercampi.</p>
+          <a href="https://pra.ufpr.br/centran/sobre/onibus-intercampi/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card prae">
+          <h3>Assistência Estudantil (PRAE)</h3>
+          <p>Auxílios, saúde mental e políticas de permanência.</p>
+          <a href="https://www.prae.ufpr.br/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card sibi">
+          <h3>Sistema de Bibliotecas (SiBi)</h3>
+          <p>Consulta ao acervo, empréstimos e serviços de biblioteca.</p>
+          <a href="https://bibliotecas.ufpr.br/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card internacional">
+          <h3>Agência UFPR Internacional</h3>
+          <p>Mobilidade acadêmica, convênios e orientação a estrangeiros.</p>
+          <a href="https://internacional.ufpr.br/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card estagios">
+          <h3>Estágios (COAPPE/PROGRAP)</h3>
+          <p>Regras, formulários e editais de estágios.</p>
+          <a href="https://www.prograd.ufpr.br/portal/coafe/ue/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card casa3">
+          <h3>CASA 3 (Saúde)</h3>
+          <p>Centro de Atenção à Saúde – atendimentos ambulatoriais.</p>
+          <a href="https://progepe.ufpr.br/progepe/caiss/casa3/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card casa4">
+          <h3>CASA 4 (Saúde)</h3>
+          <p>Psicologia, clínica médica e odontologia no Campus Agrárias.</p>
+          <a href="https://progepe.ufpr.br/progepe/caiss/casa4/" target="_blank" rel="noopener">Acessar</a>
+        </div>
+
+        <div class="card secretaria">
+          <h3>Secretaria Online (SEPT/TADS)</h3>
+          <p>Serviços de secretaria para estudantes do TADS/SEPT.</p>
+          <a href="http://200.236.3.198:28080/secretariaonline/Home" target="_blank" rel="noopener">Acessar</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>Protótipo estático © 2025</footer>
+  </body>
+</html>
